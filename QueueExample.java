@@ -1,22 +1,27 @@
-class MyQueue<T> {
+import java.util.ArrayList;
+import java.util.LinkedList;
+
+class MyQueue<T> extends LinkedList<T> {
 
     public MyQueue() {
+        super();
     }
 
     public void enqueue(T item) {
+        this.add(item);
     }
 
     public T dequeue() {
-        return queue.first();
+        return this.removeFirst();
     }
     
     public boolean isEmpty() {
-        return queue.isEmpty();
+        return super.isEmpty();
     }
 
     // 返回队列中的元素数量
     public int size() {
-        return queue.size();
+        return super.size();
     }
 }
 
